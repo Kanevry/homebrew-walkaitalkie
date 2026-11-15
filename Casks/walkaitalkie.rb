@@ -6,8 +6,8 @@
 # AFTER a Sparkle release has been published. The URL is deliberately the VERSIONED
 # DMG, never .../WalkAITalkie-latest.dmg -- Homebrew needs a stable checksum per version.
 cask "walkaitalkie" do
-  version "2.12.5"
-  sha256 "2508ba4efb00d833e1d54a140bac020d9bbaed255033c5ea1261f1a8284d388b"
+  version "2.12.6"
+  sha256 "26319f6a85803bf13b114d181671712c8b8a21303f2e9623cd8f78f9327dd922"
 
   url "https://oj0jtcebfrfsieei.public.blob.vercel-storage.com/releases/WalkAITalkie-v#{version}.dmg"
   name "WalkAITalkie"
@@ -23,9 +23,9 @@ cask "walkaitalkie" do
     strategy :sparkle, &:short_version
   end
 
-  # LSMinimumSystemVersion in the shipped bundle is 26.0 (MACOSX_DEPLOYMENT_TARGET).
+  # LSMinimumSystemVersion in the shipped bundle is 27.0 (MACOSX_DEPLOYMENT_TARGET) since 2.12.6.
   # Homebrew 6 reads a bare symbol as ">= that release"; the string form is deprecated.
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "WalkAITalkie.app"
 
