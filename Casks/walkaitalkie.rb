@@ -6,8 +6,8 @@
 # AFTER a Sparkle release has been published. The URL is deliberately the VERSIONED
 # DMG, never .../WalkAITalkie-latest.dmg -- Homebrew needs a stable checksum per version.
 cask "walkaitalkie" do
-  version "2.12.6"
-  sha256 "26319f6a85803bf13b114d181671712c8b8a21303f2e9623cd8f78f9327dd922"
+  version "2.12.7"
+  sha256 "25870e5c67b32486a2b3ea79c8575998e4064f724713015472da2be04caaf9ac"
 
   url "https://oj0jtcebfrfsieei.public.blob.vercel-storage.com/releases/WalkAITalkie-v#{version}.dmg"
   name "WalkAITalkie"
